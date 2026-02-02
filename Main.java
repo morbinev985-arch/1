@@ -92,5 +92,6 @@ public class Main {
 
         System.out.println(Arrays.toString(firstArray));
         System.out.println();
+        System.out.println("end");
     }
 }
